@@ -1,0 +1,38 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/RppPose.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Accel.idl"
+#include "geometry_msgs/msg/Pose.idl"
+#include "geometry_msgs/msg/Twist.idl"
+#include "std_msgs/msg/Header.idl"
+
+module race_msgs {
+  module msg {
+    struct RppPose {
+      @verbatim (language="comment", text=
+        "Time on the pose")
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "location and orientation")
+      geometry_msgs::msg::Pose pose;
+
+      @verbatim (language="comment", text=
+        "speed")
+      geometry_msgs::msg::Twist twist;
+
+      @verbatim (language="comment", text=
+        "acceleration")
+      geometry_msgs::msg::Accel acceleration;
+
+      double speed_mps;
+
+      double acc_mps2;
+
+      double curvature_radm;
+
+      double bank_angle;
+    };
+  };
+};

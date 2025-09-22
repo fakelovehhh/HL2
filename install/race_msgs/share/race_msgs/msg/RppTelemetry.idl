@@ -1,0 +1,85 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/RppTelemetry.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+#include "race_msgs/msg/StopType.idl"
+#include "race_msgs/msg/StrategyType.idl"
+
+module race_msgs {
+  module msg {
+    struct RppTelemetry {
+      builtin_interfaces::msg::Time stamp;
+
+      double x;
+
+      double calculated_x;
+
+      double y;
+
+      double calculated_y;
+
+      double speed;
+
+      uint8 ttl_index;
+
+      boolean is_pose_accurate;
+
+      double target_speed;
+
+      race_msgs::msg::StopType stop_type;
+
+      race_msgs::msg::StrategyType strategy_type;
+
+      boolean is_ttc_missing;
+
+      boolean is_pose_missing;
+
+      boolean is_objects_missing;
+
+      double current_s;
+
+      double current_d;
+
+      double current_s_speed;
+
+      double current_d_speed;
+
+      double current_s_acc;
+
+      double current_d_acc;
+
+      double desired_s;
+
+      double desired_d;
+
+      double desired_speed;
+
+      double desired_s_speed;
+
+      double desired_d_speed;
+
+      double desired_s_acc;
+
+      double desired_d_acc;
+
+      uint64 n_paths_generated;
+
+      uint64 n_paths_non_existent;
+
+      uint64 n_paths_constraint_violated;
+
+      uint64 n_paths_collision;
+
+      uint64 n_paths_passed;
+
+      boolean optimal_path_exists;
+
+      boolean any_acc_violated;
+
+      boolean any_speed_violated;
+
+      boolean any_curv_violated;
+    };
+  };
+};

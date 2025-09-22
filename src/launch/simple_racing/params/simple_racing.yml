@@ -1,0 +1,53 @@
+/controller_manager:
+  ros__parameters:
+    # Controller manager settings
+    manager:
+      debug: true
+      control_pub_rate: 50  # Hz
+      plugins:
+        - control::longitudinal::PIDLonController
+        - control::lateral::PurePursuitController
+
+    # Longitudinal control parameters (PID)
+    longitudinal:
+      pid:
+        kp: 100.0
+        ki: 0.1
+        kd: 0.05
+        min_throttle: -20.0
+        max_throttle: 100.0
+        max_velocity: 80.0  # m/s
+
+    # Lateral control parameters (Pure Pursuit)
+    lateral:
+      pure_pursuit:
+        look_ahead_distance: 10.0  # meters
+        wheel_base: 2.987 # meters
+        max_steering_angle: 0.349066  # radians (~20 degrees)
+        smoothing_factor: 0.9  # smoothing factor (0.0-1.0)
+      
+      # PID参数 - 正确缩进
+      pid:
+        kp: 5.0
+        ki: 0.0
+        kd: 36.0
+      
+      # Stanley控制器参数 - 正确缩进
+      stanley:
+        k: 2.0
+        min_velocity: 1.0
+
+/global_planning:
+  ros__parameters:
+    debug: false                        # Enable/disable debug logging
+    visualize: false                    # Enable/disable visualization
+    global_path_publish_rate: 1         # Rate at which global path is published (Hz)
+    local_path_publish_rate: 10         # Rate at which local path is published (Hz)
+    local_path_length_m: 5.0           # Length of local path in meters # this is the next waypoint
+    planning_odom_publish_rate: 10      # Rate at which planning odom is published (Hz)
+    csv_file_path: src/launch/simple_racing/params/test_1(11).csv
+
+/autoware_lgsvl_interface:
+  ros__parameters:
+    max_accel_mps2: 1.0
+    max_decel_mps2: -3.0

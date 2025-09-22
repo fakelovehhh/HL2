@@ -1,0 +1,1 @@
+autonomy_bringup:base_common:cv_bridge:geometry_msgs:gps_msgs:lgsvl_bridge:lgsvl_msgs:nav_msgs:race_msgs:rclcpp:sensor_msgs:tf2:tf2_geometry_msgs:tf2_ros

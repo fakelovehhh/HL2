@@ -1,0 +1,65 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/TireTempReport.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module race_msgs {
+  module msg {
+    struct TireTempReport {
+      builtin_interfaces::msg::Time stamp;
+
+      @verbatim (language="comment", text=
+        "Tire Temp (outside)")
+      float lf_inner_temp;
+
+      float lf_middle_temp;
+
+      float lf_outer_temp;
+
+      float lr_inner_temp;
+
+      float lr_middle_temp;
+
+      float lr_outer_temp;
+
+      float rf_inner_temp;
+
+      float rf_middle_temp;
+
+      float rf_outer_temp;
+
+      float rr_inner_temp;
+
+      float rr_middle_temp;
+
+      float rr_outer_temp;
+
+      @verbatim (language="comment", text=
+        "Carcass Temp (inside)")
+      float lfc_inner_temp;
+
+      float lfc_middle_temp;
+
+      float lfc_outer_temp;
+
+      float lrc_inner_temp;
+
+      float lrc_middle_temp;
+
+      float lrc_outer_temp;
+
+      float rfc_inner_temp;
+
+      float rfc_middle_temp;
+
+      float rfc_outer_temp;
+
+      float rrc_inner_temp;
+
+      float rrc_middle_temp;
+
+      float rrc_outer_temp;
+    };
+  };
+};

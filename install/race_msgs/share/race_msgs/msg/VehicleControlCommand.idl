@@ -1,0 +1,53 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/VehicleControlCommand.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module race_msgs {
+  module msg {
+    module VehicleControlCommand_Constants {
+      const uint8 LON_CONTROL_THROTTLE = 0;
+      const uint8 LON_CONTROL_SPEED = 1;
+    };
+    struct VehicleControlCommand {
+      builtin_interfaces::msg::Time stamp;
+
+      @verbatim (language="comment", text=
+        "Accelerator pedal position from 0 to 100.")
+      double accelerator_cmd;
+
+      @verbatim (language="comment", text=
+        "Brake pedal position. Range varies by platform." "\n"
+        "IAC car uses absolute brake pressure kpi" "\n"
+        "Less advanced platforms may use 0 to 100.")
+      double brake_cmd;
+
+      @verbatim (language="comment", text=
+        "Steering (radian) at tyre")
+      double steering_cmd;
+
+      @verbatim (language="comment", text=
+        "Speed control for supported platforms")
+      double speed_cmd;
+
+      @verbatim (language="comment", text=
+        "Switch between accel+brake / speed command")
+      @default (value=0)
+      uint8 lon_control_type;
+
+      @verbatim (language="comment", text=
+        "Desired gear between 1-6." "\n"
+        "TODO(dvd): Is 0 allowed as 'neutral'?")
+      uint8 gear_cmd;
+
+      @verbatim (language="comment", text=
+        "Request PURPLE_FLAG.")
+      boolean emergency_stop_cmd;
+
+      @verbatim (language="comment", text=
+        "Request Push2Pass.")
+      boolean push2pass_cmd;
+    };
+  };
+};

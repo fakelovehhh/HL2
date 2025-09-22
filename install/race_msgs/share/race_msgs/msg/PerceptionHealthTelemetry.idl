@@ -1,0 +1,37 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/PerceptionHealthTelemetry.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module race_msgs {
+  module msg {
+    struct PerceptionHealthTelemetry {
+      builtin_interfaces::msg::Time stamp;
+
+      double cam_right_freq;
+
+      double cam_left_freq;
+
+      double cam_front_freq;
+
+      double cam_front_left_freq;
+
+      double cam_front_right_freq;
+
+      double cam_rear_freq;
+
+      double lidar_right_freq;
+
+      double lidar_front_freq;
+
+      double lidar_left_freq;
+
+      double lidar_rear_freq;
+
+      double radar_rear_freq;
+
+      double radar_front_freq;
+    };
+  };
+};

@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/RaceControlRestOfField.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module race_msgs {
+  module msg {
+    struct RaceControlRestOfField {
+      builtin_interfaces::msg::Time stamp;
+
+      uint8 comp_veh_num;
+
+      uint8 comp_veh_flag;
+
+      uint8 comp_rank;
+
+      uint8 comp_laps_count;
+
+      double comp_lap_distance;
+
+      double comp_speed;
+    };
+  };
+};

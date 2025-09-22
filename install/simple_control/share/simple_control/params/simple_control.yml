@@ -1,0 +1,51 @@
+# simple_control.yml - 支持所有控制模式
+/**:
+  ros__parameters:
+    manager:
+      debug: true
+      control_pub_rate: 50
+      plugins:
+        - control::longitudinal::PIDLonController
+        - control::lateral::PurePursuitController
+
+    longitudinal:
+      pid:
+        kp: 100.0
+        ki: 0.1
+        kd: 0.05
+        min_throttle: -20.0
+        max_throttle: 100.0
+        max_velocity: 80.0  # m/s
+
+    lateral:
+      # 控制模式: "pure_pursuit", "pid", "lqr", "lqr_enhanced"
+      control_mode: "lqr"
+      
+      # Pure Pursuit参数
+      pure_pursuit:
+        look_ahead_distance: 15.0
+        wheel_base: 2.987
+        max_steering_angle: 0.349066  # 20度
+        smoothing_factor: 0.5
+      
+      # PID参数
+      pid:
+        kp: 1.0
+        ki: 0.0
+        kd: 0.5
+        look_ahead_for_cte: 0.1 # 用于CTE计算的前瞻距离
+      
+      # LQR参数
+      lqr:
+        # Q矩阵权重 [横向误差, 横向误差率, 航向误差, 航向误差率]
+        q_weights: [100.0, 10.0, 100.0, 10.0]
+        r: 10.0  # 控制权重
+        design_speed: 20.0  # 设计速度 m/s
+        iterations: 100  # Riccati迭代次数
+        
+        # 车辆参数（用于enhanced LQR）
+        mass: 1500.0  # kg
+        Iz: 3000.0    # kg*m^2
+        Cf: 100000.0  # 前轮侧偏刚度 N/rad
+        Cr: 100000.0  # 后轮侧偏刚度 N/rad
+        lf: 1.8       # 前轴到质心距离 m

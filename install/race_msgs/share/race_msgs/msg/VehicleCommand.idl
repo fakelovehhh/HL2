@@ -1,0 +1,41 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/VehicleCommand.msg
+// generated code does not contain a copyright notice
+
+#include "race_msgs/msg/RaceControlHeader.idl"
+
+module race_msgs {
+  module msg {
+    struct VehicleCommand {
+      race_msgs::msg::RaceControlHeader header;
+
+      @verbatim (language="comment", text=
+        "Bitfield indicates which flags are currently active for the vehicle. A bit" "\n"
+        "set to 1 means the flag is active for that vehicle, while a bit cleared to 0" "\n"
+        "means the flag is not active for that vehicle")
+      uint32 flags;
+
+      @verbatim (language="comment", text=
+        "Bitfield indicates which position commands are currently active for the" "\n"
+        "vehicle. A bit set to 1 means the command is active for that vehicle, while" "\n"
+        "a bit cleared to 0 means there is no command of that type for the vehicle")
+      uint8 position_command;
+
+      @verbatim (language="comment", text=
+        "The vehicle’s current position in the race, e.g. 2nd place, as indicated" "\n"
+        "by the value 1 through 255.")
+      uint8 track_position;
+
+      @verbatim (language="comment", text=
+        "Number of laps completed by vehicle.")
+      uint8 laps;
+
+      @verbatim (language="comment", text=
+        "Fraction of the current lap completed by the vehicle in 0.1% increments." "\n"
+        "Each 0.1% increment is approximately 4 meters at IMS.")
+      uint16 laps_fraction;
+
+      double round_target_speed;
+    };
+  };
+};

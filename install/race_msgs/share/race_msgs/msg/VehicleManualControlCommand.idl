@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/VehicleManualControlCommand.msg
+// generated code does not contain a copyright notice
+
+#include "race_msgs/msg/RaceControlHeader.idl"
+#include "race_msgs/msg/VehicleControlCommand.idl"
+
+module race_msgs {
+  module msg {
+    struct VehicleManualControlCommand {
+      race_msgs::msg::RaceControlHeader header;
+
+      @verbatim (language="comment", text=
+        "While true, RVC will pass through manual commands instead of autonomous outputs.")
+      boolean use_manual_cmd;
+
+      @verbatim (language="comment", text=
+        "While true, RVC will limit maximum throttle to the throttle position on the manual command.")
+      boolean limit_auto_throttle;
+
+      @verbatim (language="comment", text=
+        "If true, the joystick multiplexer will give control to the joystick that sends it")
+      boolean take_control;
+
+      race_msgs::msg::VehicleControlCommand vehicle_control_command;
+    };
+  };
+};

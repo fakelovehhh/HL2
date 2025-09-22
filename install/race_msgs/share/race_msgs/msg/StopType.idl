@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/StopType.msg
+// generated code does not contain a copyright notice
+
+
+module race_msgs {
+  module msg {
+    module StopType_Constants {
+      const uint8 STOP_TYPE_NOMINAL = 0;
+      const uint8 STOP_TYPE_SAFE = 1;
+      const uint8 STOP_TYPE_IMMEDIATE = 2;
+      const uint8 STOP_TYPE_EMERGENCY = 3;
+    };
+    struct StopType {
+      @verbatim (language="comment", text=
+        "controls behavior when target speed is slower than current speed" "\n"
+        "  Value Code Logic" "\n"
+        "       0  Decelerate using nominal speed rate limit." "\n"
+        "       1  Decelerate using nominal speed rate limit and stop" "\n"
+        "       2  Decelerate as dynamically feasibly comming to a stop immediately" "\n"
+        "  3       Stop immediately. Could require locking brakes")
+      uint8 stop_type;
+    };
+  };
+};

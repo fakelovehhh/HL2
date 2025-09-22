@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/EnginePressuresReport.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module race_msgs {
+  module msg {
+    struct EnginePressuresReport {
+      builtin_interfaces::msg::Time stamp;
+
+      float fuel_pressure;
+
+      float engine_coolant_temperature;
+
+      float transmission_oil_pressure;
+
+      float transmission_oil_temperature;
+
+      float engine_oil_temperature;
+
+      float engine_oil_pressure;
+    };
+  };
+};

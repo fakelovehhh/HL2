@@ -1,0 +1,174 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/VehicleTelemetry.msg
+// generated code does not contain a copyright notice
+
+#include "gps_msgs/msg/GPSFix.idl"
+#include "race_msgs/msg/BrakeReport.idl"
+#include "race_msgs/msg/EnginePressuresReport.idl"
+#include "race_msgs/msg/EngineReport.idl"
+#include "race_msgs/msg/FaultReport.idl"
+#include "race_msgs/msg/MiscReport.idl"
+#include "race_msgs/msg/PerceptionHealthTelemetry.idl"
+#include "race_msgs/msg/PerceptionTelemetry.idl"
+#include "race_msgs/msg/Push2PassReport.idl"
+#include "race_msgs/msg/RaceControlHeader.idl"
+#include "race_msgs/msg/RaceControlRestOfField.idl"
+#include "race_msgs/msg/RdeTelemetry.idl"
+#include "race_msgs/msg/RideHeightReport.idl"
+#include "race_msgs/msg/RppTelemetry.idl"
+#include "race_msgs/msg/RvcTelemetry.idl"
+#include "race_msgs/msg/SlipAngleReport.idl"
+#include "race_msgs/msg/SteeringReport.idl"
+#include "race_msgs/msg/TargetTrajectoryCommand.idl"
+#include "race_msgs/msg/ThrottleReport.idl"
+#include "race_msgs/msg/TirePressureReport.idl"
+#include "race_msgs/msg/TireTempReport.idl"
+#include "race_msgs/msg/VehicleCommand.idl"
+#include "race_msgs/msg/VehicleControlCommand.idl"
+#include "race_msgs/msg/VehicleKinematicState.idl"
+#include "race_msgs/msg/VehicleStatus.idl"
+#include "race_msgs/msg/WheelPotentiometerReport.idl"
+#include "race_msgs/msg/WheelSpeedReport.idl"
+#include "race_msgs/msg/WheelStrainGaugeReport.idl"
+#include "sensor_msgs/msg/Imu.idl"
+#include "vision_msgs/msg/Detection3DArray.idl"
+
+module race_msgs {
+  module msg {
+    struct VehicleTelemetry {
+      race_msgs::msg::RaceControlHeader header;
+
+      uint8 version_number;
+
+      @verbatim (language="comment", text=
+        "Race Control" "\n"
+        "" "\n"
+        "Vehicle Command")
+      race_msgs::msg::VehicleCommand vehicle_cmd;
+
+      @verbatim (language="comment", text=
+        "Vehicle Control Command")
+      race_msgs::msg::VehicleControlCommand control_cmd;
+
+      @verbatim (language="comment", text=
+        "Vehicle Status")
+      race_msgs::msg::VehicleStatus vehicle_status;
+
+      @verbatim (language="comment", text=
+        "Vehicle Kinematic State")
+      race_msgs::msg::VehicleKinematicState vks;
+
+      @verbatim (language="comment", text=
+        "Push2Pass Report")
+      race_msgs::msg::Push2PassReport push2pass_rpt;
+
+      @verbatim (language="comment", text=
+        "Target Trajectory Command")
+      race_msgs::msg::TargetTrajectoryCommand target_trajectory_cmd;
+
+      @verbatim (language="comment", text=
+        "Sensors #" "\n"
+        "" "\n"
+        "GPS")
+      gps_msgs::msg::GPSFix gps_fix;
+
+      @verbatim (language="comment", text=
+        "IMU")
+      sensor_msgs::msg::Imu imu;
+
+      @verbatim (language="comment", text=
+        "Internal #" "\n"
+        "" "\n"
+        "RDE Telemetry")
+      race_msgs::msg::RdeTelemetry rde_tlm;
+
+      @verbatim (language="comment", text=
+        "RPP Telemetry")
+      race_msgs::msg::RppTelemetry rpp_tlm;
+
+      @verbatim (language="comment", text=
+        "RVC Telemetry")
+      race_msgs::msg::RvcTelemetry rvc_tlm;
+
+      @verbatim (language="comment", text=
+        "Race Car #" "\n"
+        "" "\n"
+        "Tire Report")
+      race_msgs::msg::TirePressureReport lf_tire_pressure_rpt;
+
+      race_msgs::msg::TirePressureReport lr_tire_pressure_rpt;
+
+      race_msgs::msg::TirePressureReport rf_tire_pressure_rpt;
+
+      race_msgs::msg::TirePressureReport rr_tire_pressure_rpt;
+
+      race_msgs::msg::TireTempReport tire_temp;
+
+      race_msgs::msg::WheelSpeedReport wheel_speed_rpt;
+
+      race_msgs::msg::WheelPotentiometerReport wheel_potentiometer_rpt;
+
+      race_msgs::msg::WheelStrainGaugeReport wheel_strain_gauge_rpt;
+
+      @verbatim (language="comment", text=
+        "Engine Report")
+      race_msgs::msg::EngineReport engine_rpt;
+
+      @verbatim (language="comment", text=
+        "Steering Report")
+      race_msgs::msg::SteeringReport steering_rpt;
+
+      @verbatim (language="comment", text=
+        "Brake Report")
+      race_msgs::msg::BrakeReport brake_rpt;
+
+      @verbatim (language="comment", text=
+        "Throttle Report")
+      race_msgs::msg::ThrottleReport throttle_rpt;
+
+      @verbatim (language="comment", text=
+        "Engine Pressures Report")
+      race_msgs::msg::EnginePressuresReport engine_pressures_rpt;
+
+      race_msgs::msg::RideHeightReport ride_height_rpt;
+
+      @verbatim (language="comment", text=
+        "DO Misc Report")
+      race_msgs::msg::MiscReport do_misc_rpt;
+
+      @verbatim (language="comment", text=
+        "Fault Report")
+      race_msgs::msg::FaultReport fault_rpt;
+
+      @verbatim (language="comment", text=
+        "Rest of Field Report")
+      race_msgs::msg::RaceControlRestOfField rof_rpt;
+
+      @verbatim (language="comment", text=
+        "Slip Angle Report")
+      race_msgs::msg::SlipAngleReport slip_rpt;
+
+      @verbatim (language="comment", text=
+        "laps")
+      double lap_time;
+
+      float long_error;
+
+      float yaw_error;
+
+      float commanded_yaw;
+
+      @verbatim (language="comment", text=
+        "Perception #" "\n"
+        "" "\n"
+        "perception telemetry")
+      race_msgs::msg::PerceptionTelemetry perception_telemetry;
+
+      race_msgs::msg::PerceptionHealthTelemetry perception_health_telemetry;
+
+      @verbatim (language="comment", text=
+        "perception stack output")
+      vision_msgs::msg::Detection3DArray tracked_objects;
+    };
+  };
+};

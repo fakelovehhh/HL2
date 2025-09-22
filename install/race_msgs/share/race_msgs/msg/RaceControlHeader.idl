@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/RaceControlHeader.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module race_msgs {
+  module msg {
+    struct RaceControlHeader {
+      builtin_interfaces::msg::Time stamp;
+
+      @verbatim (language="comment", text=
+        "Indicates which car the command is targeting.")
+      uint8 vehicle_number;
+
+      @verbatim (language="comment", text=
+        "Used to ignore commands that arrive out-of-sequence.")
+      uint8 sequence_number;
+    };
+  };
+};

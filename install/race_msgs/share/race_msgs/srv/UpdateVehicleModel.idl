@@ -1,0 +1,16 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from race_msgs/srv/UpdateVehicleModel.srv
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Float32MultiArray.idl"
+
+module race_msgs {
+  module srv {
+    struct UpdateVehicleModel_Request {
+      float input;
+    };
+    struct UpdateVehicleModel_Response {
+      sequence<std_msgs::msg::Float32MultiArray> output;
+    };
+  };
+};

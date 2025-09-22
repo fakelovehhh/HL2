@@ -1,0 +1,41 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/EngineReport.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module race_msgs {
+  module msg {
+    struct EngineReport {
+      builtin_interfaces::msg::Time stamp;
+
+      boolean engine_on_status;
+
+      @verbatim (language="comment", text=
+        "Run switch 1 implies fuel pumps are on and primed/priming" "\n"
+        "Run switch 0 implies pumps are off")
+      boolean engine_run_switch_status;
+
+      float throttle_position;
+
+      int8 current_gear;
+
+      float engine_rpm;
+
+      float vehicle_speed_kmph;
+
+      @verbatim (language="comment", text=
+        "Gear shift status" "\n"
+        "0: Uninitialised" "\n"
+        "1: Ready to shift" "\n"
+        "2: Locked Out" "\n"
+        "3: Upshift in progress" "\n"
+        "4: Downshift in progress")
+      int8 gear_shift_status;
+
+      float fuel_used;
+
+      float torque_at_wheels;
+    };
+  };
+};

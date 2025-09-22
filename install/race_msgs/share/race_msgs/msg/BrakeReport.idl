@@ -1,0 +1,37 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/BrakeReport.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module race_msgs {
+  module msg {
+    struct BrakeReport {
+      builtin_interfaces::msg::Time stamp;
+
+      @verbatim (language="comment", text=
+        "0-100")
+      float brake_cmd;
+
+      float brake_pressure_psi;
+
+      boolean fault_brake_system;
+
+      @verbatim (language="comment", text=
+        "actual values")
+      uint16 brake_pressure_fdbk_front;
+
+      uint16 brake_pressure_fdbk_rear;
+
+      uint8 brk_pressure_fdbk_counter;
+
+      double brake_temp_fl;
+
+      double brake_temp_fr;
+
+      double brake_temp_rl;
+
+      double brake_temp_rr;
+    };
+  };
+};

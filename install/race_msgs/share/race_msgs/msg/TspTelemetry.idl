@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/TspTelemetry.msg
+// generated code does not contain a copyright notice
+
+
+module race_msgs {
+  module msg {
+    struct TspTelemetry {
+      string tsp_name;
+
+      boolean enabled;
+
+      string current_tsp_segment;
+
+      sequence<string> tsp_segment_names;
+
+      sequence<double> percentage_points;
+
+      sequence<double> speeds;
+    };
+  };
+};

@@ -1,0 +1,33 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/RoadLinePolynom.msg
+// generated code does not contain a copyright notice
+
+
+module race_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "The ID of the line")
+    struct RoadLinePolynom {
+      int16 line_id;
+
+      @verbatim (language="comment", text=
+        "The polynomial coefficients")
+      double c0;
+
+      double c1;
+
+      double c2;
+
+      double c3;
+
+      @verbatim (language="comment", text=
+        "The line curvature radius, got from the RND data. If the line is straight," "\n"
+        "then this field is set to 99000.0 (infinite curve radius)")
+      double curvature_radius;
+
+      @verbatim (language="comment", text=
+        "1/2c2, or 99000.0 (infinite curve radius) if c2=0.")
+      double estimated_curvature_radius;
+    };
+  };
+};

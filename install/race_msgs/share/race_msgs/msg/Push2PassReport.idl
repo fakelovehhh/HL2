@@ -1,0 +1,32 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/Push2PassReport.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module race_msgs {
+  module msg {
+    module Push2PassReport_Constants {
+      const uint8 UNINITIALIZED = 0;
+      const uint8 NOT_PERMITTED = 1;
+      const uint8 PERMITTED = 2;
+      const uint8 ACTIVE = 3;
+      const uint8 EXHAUSTED = 4;
+      const uint8 UNLIMITED = 5;
+      const uint8 RESETTING = 6;
+    };
+    struct Push2PassReport {
+      builtin_interfaces::msg::Time stamp;
+
+      uint8 push2pass_status;
+
+      @verbatim (language="comment", text=
+        "Push to pass boost remaining in seconds")
+      float push2pass_budget_s;
+
+      @verbatim (language="comment", text=
+        "Percentage of throttle limit that can be applied when push to pass is active")
+      float push2pass_active_app_limit;
+    };
+  };
+};

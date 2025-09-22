@@ -1,0 +1,14 @@
+source;share/lgsvl_bridge/hook/cmake_prefix_path.ps1
+source;share/lgsvl_bridge/hook/cmake_prefix_path.dsv
+source;share/lgsvl_bridge/hook/cmake_prefix_path.sh
+source;share/lgsvl_bridge/hook/path.ps1
+source;share/lgsvl_bridge/hook/path.dsv
+source;share/lgsvl_bridge/hook/path.sh
+source;share/lgsvl_bridge/hook/pythonscriptspath.ps1
+source;share/lgsvl_bridge/hook/pythonscriptspath.dsv
+source;share/lgsvl_bridge/hook/pythonscriptspath.sh
+source;share/lgsvl_bridge/local_setup.bash
+source;share/lgsvl_bridge/local_setup.dsv
+source;share/lgsvl_bridge/local_setup.ps1
+source;share/lgsvl_bridge/local_setup.sh
+source;share/lgsvl_bridge/local_setup.zsh

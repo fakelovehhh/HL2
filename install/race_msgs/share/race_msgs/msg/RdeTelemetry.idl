@@ -1,0 +1,59 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/RdeTelemetry.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+#include "race_msgs/msg/TargetTrajectoryCommand.idl"
+#include "race_msgs/msg/TspTelemetry.idl"
+
+module race_msgs {
+  module msg {
+    struct RdeTelemetry {
+      builtin_interfaces::msg::Time stamp;
+
+      double x;
+
+      double y;
+
+      double speed;
+
+      boolean is_pose_accurate;
+
+      uint8 track_flag;
+
+      uint8 vehicle_flag;
+
+      double defender_target_speed;
+
+      boolean emergency_stop_cmd;
+
+      double joystick_diff;
+
+      double pose_diff;
+
+      double rc_diff;
+
+      double opp_detections_diff;
+
+      double low_level_fault_diff;
+
+      uint8 ttl_index;
+
+      uint8 track_location;
+
+      double distance_from_sf;
+
+      double lap_percentage;
+
+      uint64 waypoint_index;
+
+      uint8 num_laps;
+
+      double lap_time;
+
+      race_msgs::msg::TargetTrajectoryCommand trajectory_command;
+
+      race_msgs::msg::TspTelemetry tsp_telemetry;
+    };
+  };
+};

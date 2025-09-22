@@ -1,0 +1,119 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/RvcTelemetry.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module race_msgs {
+  module msg {
+    struct RvcTelemetry {
+      builtin_interfaces::msg::Time stamp;
+
+      @verbatim (language="comment", text=
+        "Outputs #" "\n"
+        "" "\n"
+        "Accelerator pedal position from 0 to 100.")
+      float throttle_cmd;
+
+      @verbatim (language="comment", text=
+        "Brake pedal position from 0 to 100.")
+      float brake_cmd;
+
+      @verbatim (language="comment", text=
+        "Steering wheel position from -100 to 100.")
+      float steering_cmd;
+
+      @verbatim (language="comment", text=
+        "Path Planning #" "\n"
+        "" "\n"
+        "Commanded wayline delta from RDE, usually used in warm-up.")
+      float wayline_delta;
+
+      @verbatim (language="comment", text=
+        "Distance of lookahead (m)")
+      float lookahead_distance;
+
+      @verbatim (language="comment", text=
+        "Distance to projection on TTL")
+      float lateral_error;
+
+      @verbatim (language="comment", text=
+        "Index of lookahead waypoint")
+      float lookahead_index;
+
+      @verbatim (language="comment", text=
+        "Orthogonal projection of car position onto TTL")
+      float projection_x;
+
+      float projection_y;
+
+      @verbatim (language="comment", text=
+        "Lookahead position")
+      float lookahead_x;
+
+      float lookahead_y;
+
+      @verbatim (language="comment", text=
+        "Control #" "\n"
+        "" "\n"
+        "Target speed is equal to speed limit most of the time." "\n"
+        "If the lateral error is huge, it is the current speed (don't accelerate)." "\n"
+        "If timeout or emergency occurs, it is zero.")
+      float target_speed;
+
+      float target_lon_acc;
+
+      float target_lat_acc;
+
+      @verbatim (language="comment", text=
+        "Current speed from localization")
+      float current_speed;
+
+      @verbatim (language="comment", text=
+        "Speed limit commanded by RDE")
+      float speed_limit;
+
+      float slip_angle_deg;
+
+      @verbatim (language="comment", text=
+        "Gearbox #" "\n"
+        "" "\n"
+        "Timestamp (sec) of the last gearshift request")
+      float last_gearshift_time_sec;
+
+      @verbatim (language="comment", text=
+        "After a gearshift request, there is a configurable amount of cooldown.")
+      boolean is_in_gearshift_cooldown;
+
+      @verbatim (language="comment", text=
+        "Gear command")
+      int8 gear_command;
+
+      @verbatim (language="comment", text=
+        "If the MPC is enabled")
+      boolean mpc_enabled;
+
+      @verbatim (language="comment", text=
+        "Diagnostics #" "\n"
+        "" "\n"
+        "Something timed out in the last cycle")
+      boolean has_timeout;
+
+      @verbatim (language="comment", text=
+        "Some watchdog has not been reset even once")
+      boolean has_uninitialized_clock;
+
+      @verbatim (language="comment", text=
+        "Name of timed out stuffs")
+      string timeout_clocks;
+
+      @verbatim (language="comment", text=
+        "Name of uninitialized stuffs")
+      string uninitialized_clocks;
+
+      @verbatim (language="comment", text=
+        "Time of computation of the last cycle")
+      float cycle_sec;
+    };
+  };
+};

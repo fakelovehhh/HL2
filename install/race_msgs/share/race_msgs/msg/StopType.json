@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "race_msgs/msg/StopType",
+      "fields": [
+        {
+          "name": "stop_type",
+          "type": {
+            "type_id": 3,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "race_msgs/msg/StopType",
+      "hash_string": "RIHS01_39d072078ad3334c465cb8891e5a425859185e5d156efb601ec974e37d16a5b4"
+    }
+  ]
+}

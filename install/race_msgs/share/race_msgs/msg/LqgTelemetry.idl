@@ -1,0 +1,48 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/LqgTelemetry.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+#include "race_msgs/msg/VehicleControlCommand.idl"
+
+module race_msgs {
+  module msg {
+    struct LqgTelemetry {
+      builtin_interfaces::msg::Time stamp;
+
+      race_msgs::msg::VehicleControlCommand input_control_cmd;
+
+      double lqg_delta;
+
+      double d_ff;
+
+      double lqg_speed;
+
+      double lqg_e_cg;
+
+      double lqg_e_cg_dot;
+
+      double lqg_theta_e;
+
+      double lqg_theta_e_dot;
+
+      double future_curvature;
+
+      double lqg_e_cg_hat;
+
+      double lqg_e_cg_dot_hat;
+
+      double lqg_theta_e_hat;
+
+      double lqg_theta_e_dot_hat;
+
+      double yaw;
+
+      double yaw_rate;
+
+      double vx;
+
+      double vy;
+    };
+  };
+};

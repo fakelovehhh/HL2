@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/CtManagerDiag.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module race_msgs {
+  module msg {
+    struct CtManagerDiag {
+      builtin_interfaces::msg::Time stamp;
+
+      @verbatim (language="comment", text=
+        "Data for debugging")
+      uint16 num_cycles_purple_flag;
+
+      uint16 num_emergency_stop;
+
+      uint16 num_cycles_missing_raptor_cmd;
+
+      uint16 num_cycles_raptor_error;
+    };
+  };
+};

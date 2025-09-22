@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "race_msgs/msg/VehicleFlag",
+      "fields": [
+        {
+          "name": "flag",
+          "type": {
+            "type_id": 3,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": "0"
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "race_msgs/msg/VehicleFlag",
+      "hash_string": "RIHS01_756015bf50c16c1d7baec9e576e0f760cda3ecc28596ce5b382077b19c4d7541"
+    }
+  ]
+}

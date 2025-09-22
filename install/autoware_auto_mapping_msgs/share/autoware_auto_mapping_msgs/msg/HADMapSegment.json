@@ -1,0 +1,66 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "autoware_auto_mapping_msgs/msg/HADMapSegment",
+      "fields": [
+        {
+          "name": "primitives",
+          "type": {
+            "type_id": 145,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "autoware_auto_mapping_msgs/msg/MapPrimitive"
+          },
+          "default_value": ""
+        },
+        {
+          "name": "preferred_primitive_id",
+          "type": {
+            "type_id": 8,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": [
+      {
+        "type_name": "autoware_auto_mapping_msgs/msg/MapPrimitive",
+        "fields": [
+          {
+            "name": "id",
+            "type": {
+              "type_id": 8,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "primitive_type",
+            "type": {
+              "type_id": 17,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "type_hashes": [
+    {
+      "type_name": "autoware_auto_mapping_msgs/msg/HADMapSegment",
+      "hash_string": "RIHS01_41c9cc23c209806772308c792944dd27e73cdb8f83c42ddb44bbd315cb34aa46"
+    },
+    {
+      "type_name": "autoware_auto_mapping_msgs/msg/MapPrimitive",
+      "hash_string": "RIHS01_59338acdb387e96dbd29304a7d45128d932c67dd1a43e72188403d7e73fa3274"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/VehicleKinematicState.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/AccelWithCovariance.idl"
+#include "geometry_msgs/msg/PoseWithCovariance.idl"
+#include "geometry_msgs/msg/TwistWithCovariance.idl"
+#include "std_msgs/msg/Header.idl"
+
+module race_msgs {
+  module msg {
+    module VehicleKinematicState_Constants {
+      @verbatim (language="comment", text=
+        "Bitfield offsets of source status code")
+      const uint8 SOURCE_POS_BAD = 0;
+      const uint8 SOURCE_SPEED_BAD = 1;
+      const uint8 SOURCE_ACCEL_BAD = 2;
+      const uint8 SOURCE_WHEEL_ANGLE_BAD = 3;
+    };
+    struct VehicleKinematicState {
+      std_msgs::msg::Header header;
+
+      string child_frame_id;
+
+      @verbatim (language="comment", text=
+        "Localization outputs" "\n"
+        "pose in frame_id" "\n"
+        "velocity and accel in child_frame_id")
+      geometry_msgs::msg::PoseWithCovariance pose;
+
+      geometry_msgs::msg::TwistWithCovariance velocity;
+
+      geometry_msgs::msg::AccelWithCovariance accel;
+
+      @verbatim (language="comment", text=
+        "Wheel angle at tyre reported by platform")
+      @default (value=0.0)
+      float front_wheel_angle_rad;
+
+      @verbatim (language="comment", text=
+        "Car heading (rad) in ENU frame (bypass localization)")
+      @default (value=0.0)
+      float car_yaw;
+
+      @verbatim (language="comment", text=
+        "Velocity heading (rad) in ENU frame (bypass localization)")
+      @default (value=0.0)
+      float velocity_yaw;
+
+      @verbatim (language="comment", text=
+        "Car yaw rate (rad/s) (bypass localization)")
+      @default (value=0.0)
+      float car_yaw_rate;
+
+      @verbatim (language="comment", text=
+        "Velocity yaw rate (rad/s) (bypass localization)")
+      @default (value=0.0)
+      float velocity_yaw_rate;
+
+      @verbatim (language="comment", text=
+        "Scalar speed (m/s) (typically reported by GPS position diff)")
+      @default (value=0.0)
+      float speed_mps;
+
+      @verbatim (language="comment", text=
+        "Indication of sensor failures")
+      @default (value=0)
+      uint8 source_status_code;
+    };
+  };
+};

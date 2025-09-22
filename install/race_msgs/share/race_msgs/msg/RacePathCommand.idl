@@ -1,0 +1,30 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/RacePathCommand.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+#include "race_msgs/msg/RppTrajectory.idl"
+#include "race_msgs/msg/StopType.idl"
+
+module race_msgs {
+  module msg {
+    struct RacePathCommand {
+      builtin_interfaces::msg::Time stamp;
+
+      race_msgs::msg::RppTrajectory trajectory;
+
+      uint8 current_ttl_index;
+
+      double target_speed;
+
+      @verbatim (language="comment", text=
+        "requested acceleration rate to hit the target speed" "\n"
+        "if 0 then ignore")
+      double target_speed_rate;
+
+      boolean path_exists;
+
+      race_msgs::msg::StopType stop_type;
+    };
+  };
+};

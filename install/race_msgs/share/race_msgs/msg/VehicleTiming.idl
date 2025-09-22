@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/VehicleTiming.msg
+// generated code does not contain a copyright notice
+
+#include "race_msgs/msg/RaceControlHeader.idl"
+
+module race_msgs {
+  module msg {
+    struct VehicleTiming {
+      race_msgs::msg::RaceControlHeader header;
+
+      @verbatim (language="comment", text=
+        "Number of laps completed by vehicle.")
+      uint8 laps;
+
+      @verbatim (language="comment", text=
+        "The vehicle's current lap time in ms.")
+      float lap_time;
+
+      @verbatim (language="comment", text=
+        "The time since start of session in ms.")
+      float time_stamp;
+    };
+  };
+};

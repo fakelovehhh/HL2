@@ -1,0 +1,522 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory",
+      "fields": [
+        {
+          "name": "goal",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_Goal"
+          },
+          "default_value": ""
+        },
+        {
+          "name": "result",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_Result"
+          },
+          "default_value": ""
+        },
+        {
+          "name": "feedback",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_Feedback"
+          },
+          "default_value": ""
+        },
+        {
+          "name": "send_goal_service",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_SendGoal"
+          },
+          "default_value": ""
+        },
+        {
+          "name": "get_result_service",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_GetResult"
+          },
+          "default_value": ""
+        },
+        {
+          "name": "feedback_message",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_FeedbackMessage"
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": [
+      {
+        "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_Feedback",
+        "fields": [
+          {
+            "name": "remaining_length",
+            "type": {
+              "type_id": 6,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_FeedbackMessage",
+        "fields": [
+          {
+            "name": "goal_id",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "unique_identifier_msgs/msg/UUID"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "feedback",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_Feedback"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_GetResult",
+        "fields": [
+          {
+            "name": "request_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_GetResult_Request"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "response_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_GetResult_Response"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "event_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_GetResult_Event"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_GetResult_Event",
+        "fields": [
+          {
+            "name": "info",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "service_msgs/msg/ServiceEventInfo"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "request",
+            "type": {
+              "type_id": 97,
+              "capacity": 1,
+              "string_capacity": 0,
+              "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_GetResult_Request"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "response",
+            "type": {
+              "type_id": 97,
+              "capacity": 1,
+              "string_capacity": 0,
+              "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_GetResult_Response"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_GetResult_Request",
+        "fields": [
+          {
+            "name": "goal_id",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "unique_identifier_msgs/msg/UUID"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_GetResult_Response",
+        "fields": [
+          {
+            "name": "status",
+            "type": {
+              "type_id": 2,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "result",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_Result"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_Goal",
+        "fields": [
+          {
+            "name": "replay_path",
+            "type": {
+              "type_id": 17,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_Result",
+        "fields": [
+          {
+            "name": "unused_flag",
+            "type": {
+              "type_id": 15,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_SendGoal",
+        "fields": [
+          {
+            "name": "request_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_SendGoal_Request"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "response_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_SendGoal_Response"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "event_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_SendGoal_Event"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_SendGoal_Event",
+        "fields": [
+          {
+            "name": "info",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "service_msgs/msg/ServiceEventInfo"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "request",
+            "type": {
+              "type_id": 97,
+              "capacity": 1,
+              "string_capacity": 0,
+              "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_SendGoal_Request"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "response",
+            "type": {
+              "type_id": 97,
+              "capacity": 1,
+              "string_capacity": 0,
+              "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_SendGoal_Response"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_SendGoal_Request",
+        "fields": [
+          {
+            "name": "goal_id",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "unique_identifier_msgs/msg/UUID"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "goal",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_Goal"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_SendGoal_Response",
+        "fields": [
+          {
+            "name": "accepted",
+            "type": {
+              "type_id": 15,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "stamp",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "builtin_interfaces/msg/Time"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "builtin_interfaces/msg/Time",
+        "fields": [
+          {
+            "name": "sec",
+            "type": {
+              "type_id": 6,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "nanosec",
+            "type": {
+              "type_id": 7,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "service_msgs/msg/ServiceEventInfo",
+        "fields": [
+          {
+            "name": "event_type",
+            "type": {
+              "type_id": 3,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "stamp",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "builtin_interfaces/msg/Time"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "client_gid",
+            "type": {
+              "type_id": 51,
+              "capacity": 16,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "sequence_number",
+            "type": {
+              "type_id": 8,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "unique_identifier_msgs/msg/UUID",
+        "fields": [
+          {
+            "name": "uuid",
+            "type": {
+              "type_id": 51,
+              "capacity": 16,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "type_hashes": [
+    {
+      "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory",
+      "hash_string": "RIHS01_58396a2b4ecce809c1e2936f839648cf1b215699841a7cb69e3d91de3414e7ce"
+    },
+    {
+      "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_Feedback",
+      "hash_string": "RIHS01_3931e206541d4cc8ea5d83e45c38436fce9f0b4ec178c3cd5d1869fcbc76cd4c"
+    },
+    {
+      "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_FeedbackMessage",
+      "hash_string": "RIHS01_031f144e40644aa60aad8d78b1dc87d700937d1f3d03a07366c3f8ea3030c615"
+    },
+    {
+      "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_GetResult",
+      "hash_string": "RIHS01_8dad4e688337ce17eba62050d83081a155086063a6a8c45e3935f595d1273fb9"
+    },
+    {
+      "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_GetResult_Event",
+      "hash_string": "RIHS01_e868bb05f86f0d15e5ebb22adc8fe6953c749c14dda62c0cf8e6a8c7badc474e"
+    },
+    {
+      "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_GetResult_Request",
+      "hash_string": "RIHS01_51d85b3996bb7da532888a388132feb8b34757492c7ea6b78c029382e15d87c8"
+    },
+    {
+      "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_GetResult_Response",
+      "hash_string": "RIHS01_febdcf3171e7c756addeb091c5989578b1c596c5e467441480b6c3313a6fb551"
+    },
+    {
+      "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_Goal",
+      "hash_string": "RIHS01_c1db67abb691c67d8bf21805502081c8ca5f2ed00645c04bf60f9e45b95ed4a3"
+    },
+    {
+      "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_Result",
+      "hash_string": "RIHS01_d4b9dc92fb6adc9db5ff9577011faff85fef630d31953e53e6e3f92dee8321cc"
+    },
+    {
+      "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_SendGoal",
+      "hash_string": "RIHS01_cc25bc9dc1bbf8f6bec58409dc1376c3f61a3a8ebd1442e8dda9d28014baf578"
+    },
+    {
+      "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_SendGoal_Event",
+      "hash_string": "RIHS01_37ed3f6a1190d567a000679a7ba260897f87f6eb1d9a9bd9ee909066826c7e9b"
+    },
+    {
+      "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_SendGoal_Request",
+      "hash_string": "RIHS01_2fb6a967e24698b283a26339ad57580e321f2327d02cfb155c75c849f593962f"
+    },
+    {
+      "type_name": "autoware_auto_planning_msgs/action/ReplayTrajectory_SendGoal_Response",
+      "hash_string": "RIHS01_f370ecf91eb720f44dc23fb2c560669dbbd75c93e15eb1f5aefa23f22c134f66"
+    },
+    {
+      "type_name": "builtin_interfaces/msg/Time",
+      "hash_string": "RIHS01_b106235e25a4c5ed35098aa0a61a3ee9c9b18d197f398b0e4206cea9acf9c197"
+    },
+    {
+      "type_name": "service_msgs/msg/ServiceEventInfo",
+      "hash_string": "RIHS01_41bcbbe07a75c9b52bc96bfd5c24d7f0fc0a08c0cb7921b3373c5732345a6f45"
+    },
+    {
+      "type_name": "unique_identifier_msgs/msg/UUID",
+      "hash_string": "RIHS01_1b8e8aca958cbea28fe6ef60bf6c19b683c97a9ef60bb34752067d0f2f7ab437"
+    }
+  ]
+}

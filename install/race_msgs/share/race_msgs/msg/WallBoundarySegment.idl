@@ -1,0 +1,30 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/WallBoundarySegment.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module race_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "Time of sensor data acquisition, and the coordinate frame ID (for 3d" "\n"
+      "points).")
+    struct WallBoundarySegment {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "Number inliers in point cloud of the wall boundary segment.")
+      uint32 inliers_size;
+
+      @verbatim (language="comment", text=
+        "Wall segmentation plane coefficients.")
+      double coefficient_a;
+
+      double coefficient_b;
+
+      double coefficient_c;
+
+      double coefficient_d;
+    };
+  };
+};

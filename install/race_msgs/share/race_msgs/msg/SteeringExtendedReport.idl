@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/SteeringExtendedReport.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module race_msgs {
+  module msg {
+    struct SteeringExtendedReport {
+      builtin_interfaces::msg::Time stamp;
+
+      float steering_motor_ang_1;
+
+      float steering_motor_ang_2;
+
+      float steering_motor_ang_3;
+    };
+  };
+};

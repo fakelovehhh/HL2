@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/VehicleFlag.msg
+// generated code does not contain a copyright notice
+
+
+module race_msgs {
+  module msg {
+    module VehicleFlag_Constants {
+      const uint8 RED = 0;
+      const uint8 GREEN = 1;
+      const uint8 BLACK = 2;
+      const uint8 G10 = 10;
+      const uint8 G20 = 20;
+      const uint8 G40 = 40;
+      const uint8 G60 = 60;
+      const uint8 G80 = 80;
+      const uint8 G100 = 100;
+    };
+    @verbatim (language="comment", text=
+      "Bitfield offsets of source status code")
+    struct VehicleFlag {
+      @default (value=0)
+      uint8 flag;
+    };
+  };
+};

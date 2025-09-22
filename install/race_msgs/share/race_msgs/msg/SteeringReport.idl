@@ -1,0 +1,27 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/SteeringReport.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module race_msgs {
+  module msg {
+    struct SteeringReport {
+      builtin_interfaces::msg::Time stamp;
+
+      @verbatim (language="comment", text=
+        "The actual steering angle")
+      float front_wheel_angle_rad;
+
+      @verbatim (language="comment", text=
+        "the requested steering angle")
+      float front_wheel_angle_rad_cmd;
+
+      boolean fault_steering_system;
+
+      @verbatim (language="comment", text=
+        "The angular rate of the steering wheel")
+      float primary_steering_angular_rate;
+    };
+  };
+};

@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/TireTempReports.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+#include "race_msgs/msg/TireTempReport.idl"
+
+module race_msgs {
+  module msg {
+    struct TireTempReports {
+      builtin_interfaces::msg::Time stamp;
+
+      race_msgs::msg::TireTempReport tire_temp_rpt_01;
+
+      race_msgs::msg::TireTempReport tire_temp_rpt_02;
+
+      race_msgs::msg::TireTempReport tire_temp_rpt_03;
+
+      race_msgs::msg::TireTempReport tire_temp_rpt_04;
+    };
+  };
+};

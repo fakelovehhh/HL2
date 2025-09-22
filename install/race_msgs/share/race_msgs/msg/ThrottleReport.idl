@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/ThrottleReport.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module race_msgs {
+  module msg {
+    struct ThrottleReport {
+      builtin_interfaces::msg::Time stamp;
+
+      float acc_pedal_feedback;
+    };
+  };
+};

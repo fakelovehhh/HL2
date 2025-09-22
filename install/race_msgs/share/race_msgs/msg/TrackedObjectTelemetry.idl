@@ -1,0 +1,34 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/TrackedObjectTelemetry.msg
+// generated code does not contain a copyright notice
+
+
+module race_msgs {
+  module msg {
+    struct TrackedObjectTelemetry {
+      int32 id;
+
+      double confidence;
+
+      double lat_pos;
+
+      double long_pos;
+
+      double long_vel;
+
+      double range;
+
+      boolean ekf_updated;
+
+      double hallucination_time;
+
+      double ekf_updated_time;
+
+      double time_confidence;
+
+      double range_confidence;
+
+      double cov_confidence;
+    };
+  };
+};

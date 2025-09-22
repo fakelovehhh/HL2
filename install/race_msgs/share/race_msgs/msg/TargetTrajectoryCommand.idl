@@ -1,0 +1,70 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from race_msgs/msg/TargetTrajectoryCommand.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+#include "race_msgs/msg/StopType.idl"
+#include "race_msgs/msg/StrategyType.idl"
+
+module race_msgs {
+  module msg {
+    struct TargetTrajectoryCommand {
+      builtin_interfaces::msg::Time stamp;
+
+      @verbatim (language="comment", text=
+        "6.2.3 Appendix B3 – Vehicle Path Trajectory Update (VPTU) Message" "\n"
+        "Each cycle the RPC will pass 6 variables to the RVC.  The RPC will determine the desired TTL, Waypoint Index, Target speed, TTL transition state, Target Transition distance, and Trajectory Line Optimizer flag. The variable names and structure are as follows." "\n"
+        "a. Current_TTL_Index (Int32, index of the desired TTL within the TTL_Init_Array)" "\n"
+        "b. Waypoint_Index (Int32, (Index of the waypoint the Ego in currently at within the current TTL)" "\n"
+        "c. Target_Speed (float64, speed controlled based on table below)#" "\n"
+        "  Value Code Logic" "\n"
+        "       0  Drive to TTL WP Target Speed (index 14) unless RLO_Flag is true" "\n"
+        "  >0 Drive to the given value of Target_Speed = n" "\n"
+        "d. WaylineDelta (float64, desired distance from waypoint" "\n"
+        "index of the desired TTL within the TTL_Init_Array")
+      uint8 current_ttl_index;
+
+      @verbatim (language="comment", text=
+        "Index of the waypoint the Ego in currently at within the current TTL")
+      int32 waypoint_index;
+
+      @verbatim (language="comment", text=
+        "speed controlled based on table below" "\n"
+        "  Value Code Logic" "\n"
+        "       0  Drive to TTL WP Target Speed (index 14) unless RLO_Flag is true" "\n"
+        "  >0 Drive to the given value of Target_Speed = n")
+      double target_speed;
+
+      @verbatim (language="comment", text=
+        "Multiplier b/w 0-1")
+      double target_waypoint_scale;
+
+      double target_gap;
+
+      boolean rival_car_exists;
+
+      double rival_car_speed;
+
+      double rival_car_gap;
+
+      @verbatim (language="comment", text=
+        "requested acceleration rate to hit the target speed" "\n"
+        "if 0 then ignore")
+      double target_speed_rate;
+
+      @verbatim (language="comment", text=
+        "desired distance from waypoint")
+      double wayline_delta;
+
+      boolean push2pass_cmd;
+
+      race_msgs::msg::StopType stop_type;
+
+      race_msgs::msg::StrategyType strategy_type;
+
+      @verbatim (language="comment", text=
+        "If the car is in the pit")
+      boolean in_pit_ttl;
+    };
+  };
+};
